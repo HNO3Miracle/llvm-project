@@ -5369,7 +5369,7 @@ public:
 
   /// Returns true if the VPlan is based on a loop with an early exit.
   bool hasEarlyExit() const {
-    // An early exit plan uses branch-on-two conds in the vector region latch.
+    // An early exit plan uses BranchOnTwoConds in the vector loop region latch.
     if (const VPRegionBlock *LoopRegion = getVectorLoopRegion())
       return LoopRegion->getNumSuccessors() > 1;
 
